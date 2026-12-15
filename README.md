@@ -127,5 +127,6 @@ Possible improvements
 - Add automated unit tests
 
 ## UML diagram
+<img width="1367" height="1030" alt="image" src="https://github.com/user-attachments/assets/37bfd838-20fe-4e26-8160-4c552aa015db" />
 
-[Add your class diagram image here, for example: `![UML](uml-diagram.png)`]
+
